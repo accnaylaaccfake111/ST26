@@ -20,6 +20,7 @@ import DancePreview from "./pages/DancePreview";
 import FeedBack from "./pages/FeedBack";
 import Profile from "./pages/Profile";
 import PageNotFound from "./pages/PageNotFound";
+import AiLearning from "./pages/AiLearning";
 
 function App() {
     const [isLoggedIn, setIsLoggedIn] = useState(false);
@@ -106,6 +107,7 @@ function App() {
                     />
                     <Route path="register" element={<Register />} />
                     <Route path="*" element={<PageNotFound />} />
+                    <Route path="learning" element={<AiLearning />} />
                 </Route>
             </Routes>
         </Router>
