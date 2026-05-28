@@ -15,6 +15,7 @@ import {
     Mic,
     Camera,
     BookOpen,
+    GraduationCap,
 } from "lucide-react";
 
 const NavigationSystem = ({ isLoggedIn, user, onLogout }) => {
@@ -105,6 +106,12 @@ const NavigationSystem = ({ isLoggedIn, user, onLogout }) => {
             label: "Di sản văn hóa",
             icon: <BookOpen className="w-5 h-5" />,
             description: "Tìm hiểu lịch sử",
+        },
+        { 
+            path: "/learning", 
+            label: "Học cùng AI", 
+            icon: <GraduationCap className="w-5 h-5" />,
+            description: "Trợ lý tương tác",
         },
         {
             path: "/my-projects",
